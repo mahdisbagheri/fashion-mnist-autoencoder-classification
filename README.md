@@ -42,3 +42,18 @@ Download the four compressed IDX files from the official dataset repository and 
 ## Limitations
 
 Some learning-rate runs differ in numerical precision and epoch budget. Batch-size comparisons also differ in parameter-update counts. No repeated-seed uncertainty or matched raw-pixel baseline was reported.
+
+## Recorded results visualization
+
+![Recorded experiment comparison](figures/recorded_results.svg)
+
+## Dataset configuration and validation checks
+
+Set `PROJECT_DATA_DIR` to the directory containing the input data; `data/` is the standard location (legacy paths remain supported where applicable). Run from the repository root.
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+```
+
+Tests validate notebook syntax and selected numerical/model behavior without full dataset training.
